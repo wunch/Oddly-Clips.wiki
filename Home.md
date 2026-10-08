@@ -1,1 +1,1 @@
-Welcome to the Oddly-legal wiki!
+Welcome to the Oddly wiki!
